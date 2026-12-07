@@ -75,7 +75,8 @@ int main() {
 ```
 
 ## Output
-![Output](output.png)
+<img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/b166aab9-3bb0-4f96-9206-6631505acf16" />
+
 
 ## Result
 Thus, the C program to implement the First Come First Serve (FCFS) CPU Scheduling Algorithm was executed successfully, and the Waiting Time, Turnaround Time, Average Waiting Time, and Average Turnaround Time were obtained.
